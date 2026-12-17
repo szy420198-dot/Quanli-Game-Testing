@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-const GAME_URL = '/权力与治理_v1.17_UI第二阶段.html';
+const GAME_URL = '/权力与治理_v1.17_UI第二阶段%20(3).html';
 
 test.describe('权力与治理 - 基础浏览器测试', () => {
 
