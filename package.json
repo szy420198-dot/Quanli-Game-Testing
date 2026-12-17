@@ -1,0 +1,13 @@
+{
+  "name": "quanli-game-testing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "权力与治理游戏自动化浏览器测试系统",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.57.0"
+  }
+}
